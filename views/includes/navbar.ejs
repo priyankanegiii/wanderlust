@@ -1,0 +1,51 @@
+<style>
+  .search-btn{
+     background-color: #fe424d;
+     color: white;
+     border-radius: 25px;
+     padding: 0 1rem 0 1rem;
+  }
+  .search-btn:hover{
+    background-color: #fe424d;
+    color: white;
+  }
+  .search-btn i{
+    display: inline;
+    padding-right: 0.5rem;
+  }
+  .search-inp{
+   border-radius: 25px;
+   padding: 1rem;
+   width: 20rem;
+   padding: 0.8rem 1rem 0.8rem 5rem;
+   font-size: 1rem;
+  }
+</style>
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/listings"><i class="fa-solid fa-compass"></i></a>
+
+    <div class="collapse navbar-collapse" id="navbarNavNavAltMarkup">
+       <div class="navbar-nav">
+          <a class="nav-link active" href="/listings">Explore</a>                        
+          <a class="nav-link active" href="/listings/threads" style="color: #fe424d;">TravelThreads&#9829;</a>
+       </div>
+       <div class="navbar-nav ms-auto">
+          <form class="d-flex" role="search" method="get" action="/listings/search">
+              <input class="form-control me-2 search-inp" name="q" type="search" placeholder="Search destinations" aria-label="Search">
+              <button class="btn search-btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i>Search</button>  
+         </form>
+       </div>
+       <div class="navbar-nav ms-auto">
+          <a class="nav-link active" href="/listings/new">Airbnb your home</a>
+        <% if (!currUser){%>
+          <a class="nav-link active" aria-current="page" href="/signup"><b>signup</b></a>
+          <a class="nav-link active" href="/login"><b>login</b></a>
+        <%}%>
+        <%if(currUser){%>
+          <a class="nav-link active" href="/logout">logout</a>
+        <%}%>
+      </div>
+    </div>
+  </div>
+</nav>

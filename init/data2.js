@@ -1,0 +1,30 @@
+const samplefeedback =[
+  {
+    "Title": "Peaceful Escape in the Maldives",
+    "Owner": "672a5001b91e6a4b8f1a2e90",
+    "Message": "My recent trip to the Maldives was nothing short of magical. From the moment I stepped onto the island, the calm ocean breeze and turquoise-blue waters instantly made me forget all my worries. The resort I stayed at was exceptionally well-maintained, offering both luxury and comfort. The staff were incredibly polite and ensured every small request was taken care of. The overwater villas were a dream come true — waking up to the sound of waves and watching the sunrise right from my bed felt surreal. The snorkeling and scuba diving experiences were equally mesmerizing, allowing me to witness vibrant coral reefs and colorful marine life up close. One thing that truly stood out was how eco-friendly the resort was, promoting sustainable tourism while ensuring the natural beauty of the island remained untouched. The food, too, was delicious — fresh seafood and tropical fruits every day. It’s rare to find a place where serenity and adventure coexist so perfectly, but the Maldives truly achieves that balance. I returned home completely rejuvenated and already planning my next visit."
+  },
+  {
+    "Title": "Unforgettable Bali Adventure",
+    "Owner": "672a503ec91f9e4a1c4d129a",
+    "Message": "Bali was a breathtaking experience filled with culture, nature, and adventure. I spent seven days exploring everything from the rice terraces in Ubud to the beaches in Seminyak, and every part of the island had its own charm. The locals were warm and welcoming, always smiling and willing to help. I especially enjoyed visiting the temples — Tanah Lot during sunset was simply mesmerizing. The food scene in Bali was another highlight, offering a perfect blend of Indonesian spices and international flavors. I loved trying traditional dishes like Nasi Goreng and Mie Goreng, which were full of taste and authenticity. The island also offered plenty of adventure — surfing lessons, ATV rides through the jungle, and hiking Mount Batur for sunrise were unforgettable experiences. My stay at a small eco-resort surrounded by lush greenery was peaceful beyond words. Every morning began with yoga and fresh coconut water, which set the perfect tone for the day. Bali is not just a destination; it’s a feeling — one of peace, connection, and joy that stays with you long after you’ve returned home."
+  },
+  {
+    "Title": "Serene Hills of Uttarakhand",
+    "Owner": "672a509eb21a8d92f2d7b6a5",
+    "Message": "Uttarakhand has always been on my travel bucket list, and this trip finally made me realize why people call it 'Devbhoomi' — the land of gods. The serene mountains, crystal-clear rivers, and the simplicity of life there touched my heart. I stayed in a cozy wooden cottage in Nainital surrounded by pine trees, and waking up to the sound of birds each morning felt divine. One of my favorite experiences was boating on the Naini Lake during sunset — the calm water reflecting the golden sky was a sight I’ll never forget. The people were humble and friendly, and the local food was both delicious and comforting. I also took a short trek near Mukteshwar, where the panoramic view of the Himalayas was absolutely stunning. The trip gave me a sense of peace I hadn’t felt in a long time. There’s something healing about the mountains of Uttarakhand — they make you slow down and appreciate the little things in life. I left with a full heart, promising myself to return soon, maybe during the winter to experience the snow."
+  },
+  {
+    "Title": "Golden Sands of the Desert Safari",
+    "Owner": "672a50f6c9e4b321d6a75f91",
+    "Message": "My desert safari experience was one of the most thrilling adventures I’ve ever had. Driving through the golden dunes, watching the sunset paint the sand with shades of orange and pink, felt almost cinematic. The organizers had planned everything perfectly — from the jeep ride to the traditional evening camp. Camel rides, henna art, and local folk dances made the experience rich with culture. The dinner buffet under the stars was another unforgettable moment, with delicious grilled food and live music creating the perfect atmosphere. I especially enjoyed the calmness of the desert once the activities were over — it was just me, the wind, and the endless sea of sand. The silence of the desert has a unique way of grounding you and making you feel connected to nature. I also learned about the Bedouin lifestyle and their traditions, which gave me a deep appreciation for the resilience and warmth of desert communities. If you love adventure mixed with culture and tranquility, a desert safari should be on your list. It’s not just a trip; it’s an experience that stays etched in your memory forever."
+  },
+  {
+    "Title": "Calm Retreat in the Backwaters of Kerala",
+    "Owner": "672a512874b7b9e28a5b11e9",
+    "Message": "Kerala’s backwaters are truly a piece of paradise. My stay on a traditional houseboat was like floating through a dream. As the boat glided gently over the calm waters, I could see lush green paddy fields, coconut trees swaying in the breeze, and small villages along the banks. The peaceful environment made me forget the chaos of city life completely. The crew on the boat were extremely courteous and made sure every need was taken care of. The food they served — especially the freshly caught fish — was mouthwatering. I also got to witness the simple yet beautiful lifestyle of the locals, who live in harmony with nature. One morning, I woke up early to watch the sunrise over the backwaters, and that view was pure magic — soft golden light reflecting on still waters, with birds flying low across the sky. It was a moment of stillness and contentment that words can barely describe. Kerala truly lives up to its name, ‘God’s Own Country,’ and I’m grateful for the serenity it offered. I left feeling refreshed, calm, and deeply inspired by the beauty of slow living."
+  }
+]
+
+
+module.exports = {samplefeedback};
