@@ -4,7 +4,7 @@ if(process.env.NODE_ENV != "production"){
 
 const express = require('express');
 const app = express();
-const port = 8080;
+const port = process.env.PORT || 8080;
 const mongoose = require('mongoose');
 const methodOverride = require('method-override');
 const ejsMate = require('ejs-mate');
@@ -47,7 +47,7 @@ app.use(methodOverride('_method'));
 
 //creating session options
 const sessionOptions = {
-  secret:"mysupersecretcode",
+  secret: process.env.SECRET || "mysupersecretcode",
   resave : false,
   saveUnintialized:true,
   cookie:{
